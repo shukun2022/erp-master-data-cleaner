@@ -1,0 +1,23 @@
+code,name,spec,unit,category,supplier_code,status
+M-001,六角螺栓 M8,M8*30,个,紧固件,SUP-01,Active
+m-001 , 六角螺栓 M8 ,M8x30,PCS,紧固件,SUP-01,Active
+M-002,轴承 6204,6204-2RS,套,轴承,SUP-02,Active
+M-003,轴承  6204,6204-2RS,套,轴承,SUP-02,Active
+M-004,聚氨酯发泡剂,750ml,瓶,化工,SUP-03,Active
+M-005,密封圈 O型,20*2.5,,密封,SUP-04,Active
+M-006,密封圈O型,20*2.5,个,密封,SUP-04,Active
+M-007,不锈钢球阀 DN25,Q11F-16P DN25,个,阀门,SUP-05,Active
+M-008,不锈钢球伐 DN25,Q11F-16P DN25,个,阀门,SUP-05,Active
+M-009,不锈钢法兰 DN50,DN50 PN16,件,管件,SUP-06,Active
+M-010,不锈钢法兰 DN50,DN50 PN16,PCS,管件,SUP-06,Active
+M-011,电磁阀 24V,2W-025-08,个,阀门,SUP-07,Active
+M-012,电磁阀24V,2W-025-08,个,阀门,,Active
+M-013,压力表 Y-100,0-1.6MPa,块,仪表,SUP-08,Active
+M-014,压力表 Y-100,0-1.6MPa,块,仪表,SUP-08,Active
+M-015,温度传感器 PT100,PT100-3W,支,仪表,SUP-09,Active
+M-016,温度传感器PT100,PT100 3W,支,仪表,SUP-09,Active
+M-017,变频器 2.2KW,220V 2.2kW,台,电气,SUP-10,Active
+M-018,变频器2.2kW,220V,台,电气,SUP-10,Active
+,备件,标准,个,其他,SUP-11,Active
+M-020,滤芯 10寸,10" 5μm,支,耗材,SUP-12,Active
+Ｍ－０２１,滤芯 10 寸,10" 5μm,支,耗材,SUP-12,Active
